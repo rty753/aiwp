@@ -1,0 +1,55 @@
+# AI Website Content Generator
+# Copyright (C) 2024
+# This file is distributed under the same license as the AI Website Content Generator plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Website Content Generator 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ai-website-content-generator.php
+msgid "AI Website Content Generator"
+msgstr ""
+
+#: includes/class-admin-page.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin-page.php
+msgid "Claude API 设置"
+msgstr ""
+
+#: includes/class-admin-page.php
+msgid "Claude API Key"
+msgstr ""
+
+#: includes/class-admin-page.php
+msgid "请输入您的Claude API密钥"
+msgstr ""
+
+#: includes/class-admin-page.php
+msgid "常规设置"
+msgstr ""
+
+#: includes/class-admin-page.php
+msgid "自动更新SEO信息"
+msgstr ""
+
+#: includes/class-admin-page.php
+msgid "生成内容时自动更新SEO元信息"
+msgstr ""
+
+#: includes/class-admin-page.php
+msgid "更新前备份"
+msgstr ""
+
+#: includes/class-admin-page.php
+msgid "更新内容前自动备份"
+msgstr ""
